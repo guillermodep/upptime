@@ -1,7 +1,7 @@
 url: https://ilolay.com.ar/es
-status: up
-code: 200
-responseTime: 1937
-lastUpdated: 2026-12-20T00:00:05.023Z
+status: down
+code: 429
+responseTime: 372
+lastUpdated: 2026-12-20T01:40:20.085Z
 startTime: 2022-05-25T14:27:28.000Z
 generator: Upptime <https://github.com/upptime/upptime>
