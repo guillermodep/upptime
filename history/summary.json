@@ -58,17 +58,17 @@
     "url": "https://www.pichincha.com/loginNR/#/loginNR/auth/login",
     "icon": "https://icons.duckduckgo.com/ip3/www.pichincha.com.ico",
     "slug": "pichincha-cash-management",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 511,
-    "timeDay": 1120,
-    "timeWeek": 600,
-    "timeMonth": 623,
-    "timeYear": 575,
+    "time": 510,
+    "timeDay": 659,
+    "timeWeek": 574,
+    "timeMonth": 615,
+    "timeYear": 574,
     "dailyMinutesDown": {}
   },
   {
@@ -137,10 +137,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1147,
-    "timeDay": 1159,
-    "timeWeek": 1087,
+    "timeDay": 1299,
+    "timeWeek": 1095,
     "timeMonth": 1086,
-    "timeYear": 1191,
+    "timeYear": 1192,
     "dailyMinutesDown": {}
   }
 ]
