@@ -48,7 +48,7 @@
     "uptimeYear": "100.00%",
     "time": 120,
     "timeDay": 96,
-    "timeWeek": 72,
+    "timeWeek": 74,
     "timeMonth": 75,
     "timeYear": 94,
     "dailyMinutesDown": {}
@@ -66,7 +66,7 @@
     "uptimeYear": "100.00%",
     "time": 517,
     "timeDay": 596,
-    "timeWeek": 545,
+    "timeWeek": 500,
     "timeMonth": 597,
     "timeYear": 576,
     "dailyMinutesDown": {}
@@ -102,7 +102,7 @@
     "uptimeYear": "100.00%",
     "time": 149,
     "timeDay": 212,
-    "timeWeek": 165,
+    "timeWeek": 153,
     "timeMonth": 135,
     "timeYear": 137,
     "dailyMinutesDown": {}
@@ -120,7 +120,7 @@
     "uptimeYear": "100.00%",
     "time": 117,
     "timeDay": 44,
-    "timeWeek": 89,
+    "timeWeek": 98,
     "timeMonth": 77,
     "timeYear": 97,
     "dailyMinutesDown": {}
@@ -130,17 +130,17 @@
     "url": "https://ilolay.com.ar/es",
     "icon": "https://icons.duckduckgo.com/ip3/ilolay.com.ar.ico",
     "slug": "ilolay-german",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1152,
-    "timeDay": 1115,
-    "timeWeek": 1111,
-    "timeMonth": 1075,
-    "timeYear": 1193,
+    "time": 1153,
+    "timeDay": 1312,
+    "timeWeek": 1121,
+    "timeMonth": 1086,
+    "timeYear": 1194,
     "dailyMinutesDown": {}
   }
 ]
